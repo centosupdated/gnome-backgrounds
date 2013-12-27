@@ -1,7 +1,7 @@
 Summary: Desktop backgrounds packaged with the GNOME desktop
 Name: gnome-backgrounds
 Version: 3.8.1
-Release: 2%{?dist}
+Release: 3%{?dist}
 License: GPLv2
 Group: Applications/Multimedia
 URL: http://www.gnome.org
@@ -37,6 +37,9 @@ rm -rf $RPM_BUILD_ROOT%{_datadir}/locale
 %{_datadir}/backgrounds/*
 
 %changelog
+* Fri Dec 27 2013 Daniel Mach <dmach@redhat.com> - 3.8.1-3
+- Mass rebuild 2013-12-27
+
 * Wed Jul 17 2013 Matthias Clasen <mclasen@redhat.com> - 3.8.1-2
 - Rebuild without unused patches
 
