@@ -1,12 +1,12 @@
 Summary: Desktop backgrounds packaged with the GNOME desktop
 Name: gnome-backgrounds
-Version: 3.8.1
-Release: 3%{?dist}
+Version: 3.14.1
+Release: 1%{?dist}
 License: GPLv2
 Group: Applications/Multimedia
 URL: http://www.gnome.org
 #VCS: git:git://git.gnome.org/gnome-backgrounds
-Source0: http://download.gnome.org/sources/gnome-backgrounds/3.8/%{name}-%{version}.tar.xz
+Source0: http://download.gnome.org/sources/gnome-backgrounds/3.14/%{name}-%{version}.tar.xz
 BuildArch: noarch
 BuildRequires: intltool
 BuildRequires: gettext
@@ -37,6 +37,10 @@ rm -rf $RPM_BUILD_ROOT%{_datadir}/locale
 %{_datadir}/backgrounds/*
 
 %changelog
+* Wed Apr 29 2015 Matthias Clasen <mclasen@redhat.com> - 3.14.1-1
+- Update to 3.14.1
+- Resolves: #1174385
+
 * Fri Dec 27 2013 Daniel Mach <dmach@redhat.com> - 3.8.1-3
 - Mass rebuild 2013-12-27
 
